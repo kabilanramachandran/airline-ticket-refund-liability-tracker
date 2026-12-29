@@ -1,4 +1,4 @@
-ageing_bucket,items,amount_aed,provision_aed,share_pct
+ageing_bucket,open_refunds,refund_liability_aed,refund_provision_aed,share_of_liability_pct
 Current,16,1846852.98,0.0,18.74
 1-30 days,28,3030799.74,30308.0,30.76
 31-60 days,9,1212319.24,60615.96,12.3

@@ -67,6 +67,7 @@ def analyse_airline_ticket_refund_liability_tracker():
              "Priority score = amount x days overdue, so large-and-old items surface above small-and-ancient ones.",
              "Provision rates by bucket (0/1/5/15/40%) are sample policy inputs — replace with IFRS 9 expected-credit-loss rates in live use."]
 
+    summary = summary.rename(columns={'amount_aed': 'refund_liability_aed', 'provision_aed': 'refund_provision_aed', 'share_pct': 'share_of_liability_pct', 'items': 'open_refunds'})
     return metrics, summary, notes
 
 
